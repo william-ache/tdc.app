@@ -14,6 +14,6 @@ Route::middleware('auth:sanctum')->group(function () {
         return $request->user();
     });
 
-    Route::apiResource('packages', PackageController::class);
+    Route::apiResource('packages', PackageController::class)->names('api.packages');
     Route::post('collections', [CollectionController::class, 'store']);
 });
